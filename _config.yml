@@ -1,0 +1,5 @@
+# GitHub Pages runs Jekyll on this branch. The pages are plain HTML with no
+# front matter, so Jekyll copies them as they are; this only keeps the README
+# off the site.
+exclude:
+  - README.md
