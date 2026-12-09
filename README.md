@@ -22,33 +22,36 @@ policy to the list on `legal/index.html`. Nothing else counts the apps.
 
 ## Hosting
 
-GitHub Pages, from the private repository `mamykin-andrey/bytekyte-website`,
-branch `main`, root folder. `CNAME` holds the domain; `_config.yml` keeps this
-README off the site. DNS is at Cloudflare.
+Published on 2026-12-09 with GitHub Pages, from the public repository
+`mamykin-andrey/bytekyte-website` (GitHub Free serves Pages only from public
+repositories), branch `main`, root folder. A push to `main` publishes.
+`CNAME` holds the domain; `_config.yml` keeps this README off the site.
+HTTPS is enforced; GitHub issues and renews the certificate.
 
-**Not published yet.** Pages is not switched on and no DNS record points
-bytekyte.dev at GitHub, so the domain serves nothing (mail is unaffected).
+bytekyte.dev is a verified Pages domain of the `mamykin-andrey` account, so no
+other account can serve a Pages site on it.
 
-## Before publishing
+DNS is at Cloudflare. The site's records have the proxy off (DNS only), which
+GitHub needs to issue the certificate:
 
-- KVK shows the trade name as ByteKyte (the rename from AtemaMobile was sent on
-  2026-12-07).
-- The VAT id and the business address are filled in on `legal/index.html`
-  (commented-out lines are ready). How the address is shown is still to be decided.
+- `A` `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+- `AAAA` `@`: 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153
+- `CNAME` `www`: `mamykin-andrey.github.io` (GitHub redirects www to bytekyte.dev)
+- `TXT` `_github-pages-challenge-mamykin-andrey`: GitHub's domain verification;
+  keep it
 
-## Publishing
+The Proton mail records sit beside these; leave them as they are.
 
-1. Make the repository public: GitHub Free serves Pages only from public
-   repositories, and a Pages site is public either way.
-2. Repository Settings → Pages: deploy from branch `main`, folder `/ (root)`;
-   custom domain `bytekyte.dev`.
-3. At Cloudflare, add these with the proxy off (DNS only), so GitHub can issue
-   the certificate:
-   - `A` `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-   - `AAAA` `@`: 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153
-   - `CNAME` `www`: `mamykin-andrey.github.io`
-4. Once the certificate is issued (minutes to an hour), tick Enforce HTTPS, then
-   check that https://bytekyte.dev and https://www.bytekyte.dev both load.
+## Still to add
+
+Art. 3:15d BW asks for two more details on the site. The lines are ready,
+commented out, in `legal/index.html`:
+
+- the VAT id (the btw-id, never the omzetbelastingnummer)
+- the business address, once it is decided how it is shown
+
+KVK should also show ByteKyte as the trade name (the rename from AtemaMobile was
+sent on 2026-12-07).
 
 ## Try it locally
 
