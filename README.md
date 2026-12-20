@@ -9,6 +9,11 @@ page for Google sign-in consent screens.
 
 - `index.html`: the apps (each with its status and links), the contact address
 - `legal/index.html`: business details (art. 3:15d BW) and each app's privacy policy
+- `<app>/privacy/index.html`: the privacy policies of MealTale and SMS Forwarder. The apps, their
+  store listings and sign-in screens link here, so the addresses have to stay. What an app does with
+  data is in its own repo (`../foodnote`, `../smsfwd`): change its page in the same piece of work.
+  The old addresses forward here (`web/public/privacy.html` in foodnote, `privacy.html` in
+  `../smsforwarder-website`)
 - `404.html`, `style.css`, `favicon.svg`, `img/` (app icons, 144 px)
 
 Links are root-relative (`/style.css`, `/legal/`), so the site must be served
@@ -18,7 +23,8 @@ from the domain root, which also lets `404.html` work at any path.
 
 Edit its entry in `index.html`: the status (`live`, `beta`, `testing`, `dev`),
 the store link once it is published, and the privacy link. Add its privacy
-policy to the list on `legal/index.html`. Nothing else counts the apps.
+policy to the list on `legal/index.html`. An app is listed once it has
+something to show. Nothing else counts the apps.
 
 ## Hosting
 

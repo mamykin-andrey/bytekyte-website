@@ -89,3 +89,21 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .plist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .plist li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.75rem 0; border-bottom: 1px solid var(--line); }
 .plist span { color: var(--muted); font-family: var(--mono); font-size: 0.875rem; text-align: right; }
+
+/* A privacy policy: one long page of text, lists and tables */
+.policy { padding-bottom: 3rem; }
+.policy h1 { margin-bottom: 0.5rem; }
+.policy h2 { margin: 2.75rem 0 0.75rem; scroll-margin-top: 1.5rem; }
+.policy h3 { font-size: 1.0625rem; margin: 1.75rem 0 0.5rem; }
+.policy ul { margin: 0 0 1rem; padding-left: 1.25rem; max-width: 40em; }
+.policy li { margin-bottom: 0.4rem; }
+.updated { color: var(--muted); font-family: var(--mono); font-size: 0.875rem; }
+.short { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.25rem 1.25rem 0.5rem; margin: 2rem 0; }
+.short h2 { margin: 0 0 0.75rem; }
+.policy table { width: 100%; border-collapse: collapse; margin: 0 0 1.25rem; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.policy th, .policy td { text-align: left; vertical-align: top; padding: 0.75rem 1.25rem 0.75rem 0; border-bottom: 1px solid var(--line); }
+.policy th { font-family: var(--mono); font-size: 0.8125rem; font-weight: 400; color: var(--muted); }
+.policy td:first-child { width: 38%; }
+.to { display: block; color: var(--muted); font-size: 0.9375rem; }
+.policy .toc ol { margin: 0 0 0.75rem; padding-left: 1.25rem; }
+.policy code { font-family: var(--mono); font-size: 0.875em; }
