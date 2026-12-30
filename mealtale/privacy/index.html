@@ -26,7 +26,7 @@
 <main class="page policy">
   <p class="label">// mealtale</p>
   <h1>MealTale Privacy Policy</h1>
-  <p class="updated">Last updated: 20 December 2026</p>
+  <p class="updated">Last updated: 30 December 2026</p>
 
   <div class="short">
     <h2>The short version</h2>
@@ -79,24 +79,26 @@
     <li>your weigh-ins from the last 90 days, including ones from Health;</li>
     <li>the date, the time and your units.</li>
   </ul>
-  <p>The coach's answers come back to your phone. The conversation is kept there and goes into your backups, and New conversation deletes it. Insights reports saved before the coach stay on your phone and can still be read. MealTale no longer makes new ones.</p>
+  <p>The coach's answers come back to your phone. The conversation is kept there and goes into your backups, and Delete conversation, the trash icon on the coach's screen, deletes it. Insights reports saved before the coach stay on your phone and can still be read. MealTale no longer makes new ones.</p>
 
   <h3>What else they receive</h3>
   <p>MealTale does not send OpenAI or Google your name, email or IP address: the requests come from MealTale's server. With each request to OpenAI, the server sends a code made from your account, so that OpenAI can tell one account from another when it checks for abuse. The code does not show who you are. Google receives no such code. Your own words, voice or photo can show who you are, so do not include other people or details you do not want to send.</p>
-  <p>MealTale does not show a separate consent screen for this. The data goes when you tap the control that starts the feature. The meal-rating details are the exception: they go by themselves once an estimate is back. A typed estimate still in progress when the app closes is sent again when you next open the app, and one made with no connection goes once there is one.</p>
+  <p>MealTale asks before any of this is sent. One page says what goes and to whom, during setup or the first time you use AI, and nothing goes to OpenAI or Google until you tap Agree and continue. To take it back, go to Profile, then Account and Plus, then AI and your data, and tap Stop using AI. What was sent before stays with them as described below.</p>
+  <p>Once you have agreed, the data goes when you tap the control that starts the feature. The meal-rating details are the exception: they go by themselves once an estimate is back. A typed estimate still in progress when the app closes is sent again when you next open the app, and one made with no connection goes once there is one.</p>
   <p>MealTale holds a photo in memory until you save or remove the estimate. It does not save the photo in your diary or the app's storage. On Android a photo taken with the camera sits in a temporary file until it has been processed.</p>
 
   <h3>What OpenAI and Google do with it</h3>
   <p>Under OpenAI's terms for its API, OpenAI does not use this data to train its models. It keeps it for up to 30 days to check for abuse, unless the law requires longer. Under Google's terms for the paid Gemini API, Google does not use it to improve its products, and keeps it for a limited time to detect abuse and meet legal duties. MealTale does not control what either of them keeps. See <a href="https://openai.com/enterprise-privacy/">OpenAI's API privacy commitments</a> and the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.</p>
 
   <h2 id="server">3. What MealTale's server keeps</h2>
-  <p>Every AI request goes through MealTale's server, which runs on Fly.io in Amsterdam, the Netherlands. The server checks your sign-in and your allowance, then passes the request on to OpenAI or Google. It does not write your words, audio, photos or the AI's answers to its database or logs.</p>
+  <p>Every AI request goes through MealTale's server, which runs on Fly.io in Amsterdam, the Netherlands. The server checks your sign-in and your allowance, then passes the request on to OpenAI or Google. It does not write your words, audio, photos or the AI's answers to its database or logs, unless you report an answer.</p>
   <p>The server does keep these:</p>
   <table>
     <tr><th>What</th><th>Why, and for how long</th></tr>
     <tr><td>Your account ID with a record of each AI call: its kind, plan, time, tokens, seconds of voice and cost</td><td>To enforce your allowance and MealTale's spending limits. Records older than 62 days are removed automatically.</td></tr>
     <tr><td>A purchase code made from your account ID, and the link between the two</td><td>To match store notifications to your account. Kept until you delete your account.</td></tr>
     <tr><td>For a subscription: the store, the store's ID for it, the product, whether it is a trial or a test, when access ends, whether it was revoked, and your account ID</td><td>To decide whether you have MealTale Plus. No end date is set. When you delete your account, your account ID is removed from it and the rest stays.</td></tr>
+    <tr><td>A coach answer you report: the reason you pick, your question, the answer, the time and a code made from your account ID</td><td>So that a person can read it and fix what went wrong. Nothing else from your diary is sent with it. Removed after 90 days, or when you delete your account.</td></tr>
     <tr><td>Technical logs: IP address, time and path of a request, status, a code made from your account ID, plan, AI model, cost and duration</td><td>To run the service and find faults. They are held in Fly.io's logging. MealTale has set no retention period of its own.</td></tr>
     <tr><td>After you delete your account: the same records of its AI calls, with the account ID replaced by a one-way code made from it. Nothing you sent is in them.</td><td>So that deleting an account cannot reset MealTale's limits. Kept for up to 62 days, then removed automatically.</td></tr>
     <tr><td>For a deleted account: a one-way code made from the account ID, and the time</td><td>So that the deleted account cannot use AI again. No end date is set.</td></tr>
@@ -173,7 +175,7 @@
   <h3>What this removes</h3>
   <ul>
     <li>your account at Firebase Authentication;</li>
-    <li>on MealTale's server, your account ID, your purchase code and the link between your account and any subscription;</li>
+    <li>on MealTale's server, your account ID, your purchase code, the link between your account and any subscription, and the coach answers you reported;</li>
     <li>if you turned the option on: entries, weight log, targets, favorites, the coach conversation and settings on this phone.</li>
   </ul>
   <p>If the server cannot be reached at that moment, the app tries again. If that also fails, your account is still deleted, and your AI call records expire as described in section 3. Your purchase code and subscription link stay on the server until you write to us.</p>
@@ -189,12 +191,12 @@
     <li>what OpenAI and Google have received (section 2);</li>
     <li>usage statistics and crash reports. They are not linked to your account, so the app cannot find them to delete them.</li>
   </ul>
-  <p>You can also delete any single entry or weigh-in in the app, and the coach conversation with New conversation. Uninstalling MealTale removes the data in the app's storage, but it does not delete your account.</p>
+  <p>You can also delete any single entry or weigh-in in the app, and the coach conversation with Delete conversation. Uninstalling MealTale removes the data in the app's storage, but it does not delete your account.</p>
   <p><strong>If you cannot open the app,</strong> email <a href="mailto:hello@bytekyte.dev">hello@bytekyte.dev</a> from the address on your account and ask us to delete it.</p>
 
   <h2 id="choices">13. Your choices and rights</h2>
   <ul>
-    <li>With no account you can keep the diary, weigh-ins and favorites, log from favorites and recent items, scan barcodes and type the numbers off a pack. Nothing goes to OpenAI or Google if you do not use the AI features.</li>
+    <li>With no account you can keep the diary, weigh-ins and favorites, log from favorites and recent items, scan barcodes and type the numbers off a pack. Nothing goes to OpenAI or Google if you have not agreed to it, or do not use the AI features.</li>
     <li>You can export your diary from the Backup screen.</li>
     <li>You can change your data in the app, and turn off each Health and notification permission on the phone.</li>
   </ul>
