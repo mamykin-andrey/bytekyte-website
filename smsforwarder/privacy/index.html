@@ -27,7 +27,7 @@
   <p class="label">// sms forwarder</p>
   <h1>SMS Forwarder Privacy Policy</h1>
 
-  <p class="updated">Effective 11 July 2026 &middot; last updated 20 December 2026</p>
+  <p class="updated">Effective 11 July 2026 &middot; last updated 30 December 2026</p>
 
   <div class="short toc">
     <ol>
@@ -124,7 +124,7 @@
 
   <h3>Advertising</h3>
   <p>
-    The app shows a banner ad (Google AdMob) on the dashboard screen. Google may collect
+    The app shows a banner ad (Google AdMob) on the dashboard and settings screens. Google may collect
     advertising identifiers and device information to serve and measure ads, as described in
     <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's advertising policy</a>
     and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
@@ -134,8 +134,7 @@
   <table>
     <thead><tr><th>Permission</th><th>Why the app requests it</th></tr></thead>
     <tbody>
-      <tr><td>Receive SMS</td><td>Detect incoming text messages so they can be forwarded.</td></tr>
-      <tr><td>Read SMS</td><td>Read the content of incoming multi-part messages.</td></tr>
+      <tr><td>Receive SMS</td><td>Receive new text messages (sender, text and time) as they arrive, so they can be forwarded. The app cannot read messages already stored on your phone.</td></tr>
       <tr><td>Read contacts</td><td>Optional — build a sender allowlist for the contact filter feature.</td></tr>
       <tr><td>Internet</td><td>Send messages to the Telegram Bot API; load ads; send analytics/crash data.</td></tr>
       <tr><td>Foreground service</td><td>Keep the forwarding process alive with a persistent notification.</td></tr>
@@ -161,8 +160,8 @@
   <ul>
     <li>All app data (settings, credentials, contact allowlist, forwarding log) is stored locally in app-private storage on your device.</li>
     <li>The app disables Android auto-backup (<code>allowBackup="false"</code>), so this data is not copied to cloud device backups.</li>
-    <li>The forwarding log keeps a record of recent delivery attempts (status, timestamp, error type) to support retrying failed deliveries. Message text is cleared from the log once a message is delivered successfully.</li>
-    <li>You can clear the entire forwarding log at any time from Settings → Log History → Clear history.</li>
+    <li>The forwarding log keeps a record of recent delivery attempts (sender with phone numbers partly hidden, status, timestamp, error type) to support retrying failed deliveries. Message text is cleared from the log once a message is delivered successfully; if delivery fails, it is kept so you can retry, until the entry is deleted.</li>
+    <li>You can choose how long log entries are kept (1, 7 or 30 days, or forever), or delete the whole log at any time, in Settings → Log history.</li>
     <li>Uninstalling the app permanently deletes all locally stored data described in this policy.</li>
   </ul>
 
